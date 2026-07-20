@@ -1,6 +1,6 @@
-#TOPIC:  MASTER NMAP IN 2 SECONDS
+# TOPIC:  MASTER NMAP IN 2 SECONDS
 
-##Nmap (“Network Mapper”) is an open source tool for network exploration and security audit‐
+## Nmap (“Network Mapper”) is an open source tool for network exploration and security audit‐
      ing. It was designed to rapidly scan large networks, although it works fine against single
      hosts. Nmap uses raw IP packets in novel ways to determine what hosts are available on the
      network, what services (application name and version) those hosts are offering, what oper‐
@@ -16,4 +16,6 @@
      is either open, filtered, closed, or unfiltered.  Open means that an  application  on  the
      target  machine  is listening for connections/packets on that port.
 
-##In Kali Linux, Nmap (Network Mapper) is the foundational tool used for network discovery, security auditing, and reconnaissance. It is utilized by penetration testers to identify active hosts on a network, uncover open ports, determine running services and operating system versions, and detect potential vulnerabilities.
+## In Kali Linux, Nmap (Network Mapper) is the foundational tool used for network discovery, security auditing, and reconnaissance. It is utilized by penetration testers to identify active hosts on a network, uncover open ports, determine running services and operating system versions, and detect potential vulnerabilities.
+
+## Example Usage: nmap -sV scanme.org
