@@ -1,0 +1,11 @@
+# topic : network mapper
+
+## Network Mapper is a free open-source network scanning tool used  to discover  divices, open ports, services, and operating system on a network. it helps administrators and security professionals understand the security posture of their networks
+
+## nmaps exists tyo simplify network discovery and security auditing. it is widely used by cybersecurity
+
+## Example 1: Scan a single Host      Description: check which common ports are open on a target host 
+
+## common mistakes 1: scanning networks without authorization.  How to aviod : always obtion wrriten permission before scanning any network or system you do not own
+
+## References Nmap offical website: Nmap
